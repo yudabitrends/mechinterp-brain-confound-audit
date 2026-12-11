@@ -1,7 +1,7 @@
 # A causal-exposure release criterion for scanner confounds in multi-site brain-disorder classifiers
 
 Code for the paper *"Residual decodability is not enough: a causal-exposure release criterion for scanner
-confounds in multi-site brain-disorder classifiers"* (under review at *Medical Image Analysis*).
+confounds in multi-site brain-disorder classifiers"*.
 
 We open a **frozen** multi-site brain-disorder classifier (sMRI 3D-ViT + functional-connectivity transformer +
 cross-attention fusion) with mechanistic interpretability and ask whether the **scanner/site** confound is merely
@@ -86,8 +86,7 @@ recover any individual scan.
 
 ## Citation
 
-A citation entry (DOI) will be added upon publication. Please cite the *Medical Image Analysis* paper if you use
-this code.
+A citation entry will be added if the paper is published.
 
 ## License
 
